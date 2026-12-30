@@ -4,7 +4,9 @@ A fully 3D motion-graphics personal portfolio for Chiranjib Das, built with
 plain HTML, CSS and JavaScript plus a custom Three.js scene. There is no
 framework and no build step.
 
-**Live site:** <https://chiru-portfolio-2026.vercel.app>
+**Live site:** <https://chiranjib-portfolio-ashy.vercel.app>
+
+Every push to `main` deploys to Vercel automatically.
 
 ## Run locally
 
