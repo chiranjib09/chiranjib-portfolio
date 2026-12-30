@@ -1,0 +1,8 @@
+# Local Vercel link
+.vercel
+
+# Local preview output and editor files
+shots/
+.DS_Store
+Thumbs.db
+*.log
